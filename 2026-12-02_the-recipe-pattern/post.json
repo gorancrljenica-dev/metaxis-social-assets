@@ -1,0 +1,26 @@
+{
+  "pack": "2026-12-02_the-recipe-pattern",
+  "brand": "metaxis",
+  "language": "en",
+  "linija": "A",
+  "title": "The Recipe Pattern",
+  "source_url": "https://metaxis.io/blog/recipe-pattern-prompting",
+  "base_url": "https://gorancrljenica-dev.github.io/metaxis-social-assets/2026-12-02_the-recipe-pattern/",
+  "pdf": "carousel.pdf",
+  "thumbnail": "slides/01-cover.png",
+  "slides": [
+    "slides/01-cover.png",
+    "slides/02-statement.png",
+    "slides/03-statement.png",
+    "slides/04-rules.png",
+    "slides/05-pair.png",
+    "slides/06-close.png"
+  ],
+  "captions": {
+    "linkedin": "The Recipe Pattern fixes the process, not the question.\n\nYou give the model three to five numbered steps. Each step has one job. The model follows the order. It does not guess what comes next.\n\nWithout a clear process, the model often skips important steps. It might mix analysis with conclusions. It may answer before it has worked through the problem. The answer then feels shallow or inconsistent, even when the question was clear.\n\nA recipe can have these steps: analyze the task, organize information, work the solution out, give a final result. An optional check can follow. The order does not have to be exactly this, but an order must exist.\n\nThe pattern does not restrict creativity. The model can still reason freely within each step.\n\nUse it when you need consistency rather than surprises. Recurring tasks and complex problems with several stages are good cases.\n\nRead more: https://metaxis.io/blog/recipe-pattern-prompting\n\n#AI #PromptEngineering #RecipePattern",
+    "instagram": "The Recipe Pattern fixes the process, not the question.\n\nThree to five numbered steps. Each step has one job. The model follows the order and does not guess what comes next.\n\nUse it when you need consistency rather than surprises.\n\nRead more: metaxis.io/blog/recipe-pattern-prompting\n\n#AI #PromptEngineering #RecipePattern",
+    "facebook": "The Recipe Pattern fixes the process, not the question. You give the model three to five numbered steps. Each step has one job. The model follows the order.\n\nUse it when you need consistency rather than surprises.\n\nRead more: https://metaxis.io/blog/recipe-pattern-prompting"
+  },
+  "video": "reel.mp4",
+  "video_cover": "reel-cover.png"
+}

@@ -1,0 +1,26 @@
+{
+  "pack": "2026-12-09_meta-language-creation-pattern",
+  "brand": "metaxis",
+  "language": "en",
+  "linija": "A",
+  "title": "Meta Language Creation Pattern",
+  "source_url": "https://metaxis.io/blog/meta-language-creation-pattern-ai-vocabulary",
+  "base_url": "https://gorancrljenica-dev.github.io/metaxis-social-assets/2026-12-09_meta-language-creation-pattern/",
+  "pdf": "carousel.pdf",
+  "thumbnail": "slides/01-cover.png",
+  "slides": [
+    "slides/01-cover.png",
+    "slides/02-statement.png",
+    "slides/03-pair.png",
+    "slides/04-statement.png",
+    "slides/05-rules.png",
+    "slides/06-close.png"
+  ],
+  "captions": {
+    "linkedin": "Teach the AI your words. Once. Then use them as shorthand forever.\n\nThis is the Meta Language Creation Pattern. You don't adapt to the model. You teach the model to read you.\n\nThe structure is simple: when I say X, I mean Y. X is a word or phrase you define. Y is the exact behavior you want. Once defined, it lives in your session. You stop explaining. You just use the shorthand.\n\nNatural language is full of ambiguity. Your vocabulary is not. The model follows a contract you both agreed on.\n\nOn long projects, repeated context adds up. A defined vocabulary cuts that friction. Small cost upfront. Big gain in speed and precision.\n\nRead more: https://metaxis.io/blog/meta-language-creation-pattern-ai-vocabulary\n\n#AI #PromptEngineering #MetaLanguage",
+    "instagram": "Teach the AI your words. Once. Then use them as shorthand forever.\n\nWhen I say X, I mean Y. X is a word or phrase you define. Y is the exact behavior you want.\n\nYou don't adapt to the model. You teach the model to read you.\n\nRead more: metaxis.io/blog\n\n#AI #PromptEngineering #MetaLanguage",
+    "facebook": "Teach the AI your words. Once. Then use them as shorthand forever.\n\nThis is the Meta Language Creation Pattern. You don't adapt to the model. You teach the model to read you.\n\nSmall cost upfront. Big gain in speed and precision.\n\nhttps://metaxis.io/blog/meta-language-creation-pattern-ai-vocabulary"
+  },
+  "video": "reel.mp4",
+  "video_cover": "reel-cover.png"
+}

@@ -1,0 +1,26 @@
+{
+  "pack": "2026-12-10_menu-action-pattern",
+  "brand": "metaxis",
+  "language": "en",
+  "linija": "A",
+  "title": "Menu Action Pattern",
+  "source_url": "https://metaxis.io/blog/menu-action-pattern-control-ai-responses",
+  "base_url": "https://gorancrljenica-dev.github.io/metaxis-social-assets/2026-12-10_menu-action-pattern/",
+  "pdf": "carousel.pdf",
+  "thumbnail": "slides/01-cover.png",
+  "slides": [
+    "slides/01-cover.png",
+    "slides/02-rules.png",
+    "slides/03-statement.png",
+    "slides/04-pair.png",
+    "slides/05-pair.png",
+    "slides/06-close.png"
+  ],
+  "captions": {
+    "linkedin": "\"Make this better\" is a lousy brief when all you want is a stronger hook.\n\nIn my blog-to-Buffer workflow, I could give the AI three options:\nA. Turn this lesson into a short post.\nB. Rewrite only the hook in the existing draft.\nC. Ask me one question if the draft needs a concrete example.\n\nPick one. Tell me which one you picked. Do only that.\n\nThat's the Menu Action Pattern. I'd skip it when I'm brainstorming and don't yet know which directions are worth exploring.\n\nThe menu guides the draft. My review is what decides whether it moves on to Buffer.\n\nRead more: https://metaxis.io/blog/menu-action-pattern-control-ai-responses\n\n#AI #PromptEngineering #MenuActionPattern",
+    "instagram": "\"Make this better\" is a lousy brief when all you want is a stronger hook.\n\nThe Menu Action Pattern: give the AI options. Pick one. Tell me which one you picked. Do only that.\n\nThe menu guides the draft. My review decides whether it moves on.\n\nRead more: metaxis.io/blog/menu-action-pattern-control-ai-responses\n\n#AI #PromptEngineering #MenuActionPattern",
+    "facebook": "\"Make this better\" is a lousy brief when all you want is a stronger hook.\n\nThe Menu Action Pattern: give the AI options. Pick one. Tell me which one you picked. Do only that.\n\nThe menu guides the draft. My review decides whether it moves on.\n\nRead more: https://metaxis.io/blog/menu-action-pattern-control-ai-responses"
+  },
+  "video": "reel.mp4",
+  "video_cover": "reel-cover.png"
+}

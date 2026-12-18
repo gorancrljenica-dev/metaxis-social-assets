@@ -1,0 +1,25 @@
+{
+  "pack": "2026-12-18_the-next-step-has-rules",
+  "brand": "metaxis",
+  "language": "en",
+  "linija": "A",
+  "title": "The next step has rules",
+  "source_url": "https://metaxis.io/blog/advanced-menu-systems-agent-decision-matrix",
+  "base_url": "https://gorancrljenica-dev.github.io/metaxis-social-assets/2026-12-18_the-next-step-has-rules/",
+  "pdf": "carousel.pdf",
+  "thumbnail": "slides/01-cover.png",
+  "slides": [
+    "slides/01-cover.png",
+    "slides/02-statement.png",
+    "slides/03-statement.png",
+    "slides/04-statement.png",
+    "slides/05-close.png"
+  ],
+  "captions": {
+    "linkedin": "The next step has rules.\n\nA simple menu limits the AI to one choice. An advanced menu changes which steps are allowed as the work moves forward.\n\nIn a blog-to-Buffer workflow, the agent drafts first. A new draft needs a real example. If one is missing, the agent asks for it. Only you clear the draft. After that, it moves to the content pack.\n\nFor a new hook, use one prompt. Pick the step that fits the stage.\n\nRead the full guide: https://metaxis.io/blog/advanced-menu-systems-agent-decision-matrix\n\n#AI #AIAgents #Workflow",
+    "instagram": "The next step has rules.\n\nA simple menu limits the AI to one choice. An advanced menu changes which steps are allowed as the work moves forward.\n\nA new draft needs a real example. Only you clear the draft.\n\nPick the step that fits the stage.\n\nRead the full guide at metaxis.io/blog\n\n#AI #AIAgents #Workflow",
+    "facebook": "The next step has rules.\n\nA simple menu limits the AI to one choice. An advanced menu changes which steps are allowed as the work moves forward.\n\nFor a new hook, use one prompt. Pick the step that fits the stage.\n\nRead the full guide: https://metaxis.io/blog/advanced-menu-systems-agent-decision-matrix"
+  },
+  "video": "reel.mp4",
+  "video_cover": "reel-cover.png"
+}

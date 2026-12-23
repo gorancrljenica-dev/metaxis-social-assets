@@ -1,0 +1,25 @@
+{
+  "pack": "2026-12-23_few-shot-prompting",
+  "brand": "metaxis",
+  "language": "en",
+  "linija": "A",
+  "title": "Few-shot prompting",
+  "source_url": "https://metaxis.io/blog/few-shot-prompting-style-format-consistency",
+  "base_url": "https://gorancrljenica-dev.github.io/metaxis-social-assets/2026-12-23_few-shot-prompting/",
+  "pdf": "carousel.pdf",
+  "thumbnail": "slides/01-cover.png",
+  "slides": [
+    "slides/01-cover.png",
+    "slides/02-statement.png",
+    "slides/03-statement.png",
+    "slides/04-statement.png",
+    "slides/05-close.png"
+  ],
+  "captions": {
+    "linkedin": "Show, don't explain. Give the AI two or three good examples. Then make your real request. That is few-shot prompting.\n\nLanguage models match patterns. They don't follow rules. A concrete example beats a paragraph of instructions. You give a few Input and Output pairs, then a new input. The model does not memorize them. It uses them as a reference, in that session only.\n\nMy content pipeline works this way. Before it writes a post, it reads a folder of approved posts. Same voice. Same shape.\n\nFew-shot is only as good as its examples. Keep them clear, typical and consistent. Mixed examples give unstable results.\n\nUse it for a fixed format or a steady style. Skip it for exact math or open creative work.\n\nhttps://metaxis.io/blog/few-shot-prompting-style-format-consistency\n\n#AI #PromptEngineering #FewShot",
+    "instagram": "Show, don't explain. Give the AI two or three good examples. Then make your real request. That is few-shot prompting.\n\nYou are not teaching it rules. You are showing it what correct looks like.\n\nKeep examples clear, typical and consistent. Mixed examples give unstable results.\n\nFull lesson on the blog: metaxis.io/blog\n\n#AI #PromptEngineering #FewShot",
+    "facebook": "Show, don't explain. Give the AI two or three good examples. Then make your real request. That is few-shot prompting.\n\nLanguage models match patterns. They don't follow rules. Two good examples beat ten sentences of rules.\n\nFull lesson: https://metaxis.io/blog/few-shot-prompting-style-format-consistency\n\n#AI #PromptEngineering #FewShot"
+  },
+  "video": "reel.mp4",
+  "video_cover": "reel-cover.png"
+}

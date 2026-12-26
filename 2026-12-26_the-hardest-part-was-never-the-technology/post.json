@@ -1,0 +1,27 @@
+{
+  "pack": "2026-12-26_the-hardest-part-was-never-the-technology",
+  "brand": "metaxis",
+  "language": "en",
+  "linija": "A",
+  "title": "The hardest part was never the technology",
+  "source_url": null,
+  "base_url": "https://gorancrljenica-dev.github.io/metaxis-social-assets/2026-12-26_the-hardest-part-was-never-the-technology/",
+  "pdf": "carousel.pdf",
+  "thumbnail": "slides/01-cover.png",
+  "slides": [
+    "slides/01-cover.png",
+    "slides/02-statement.png",
+    "slides/03-statement.png",
+    "slides/04-rules.png",
+    "slides/05-pair.png",
+    "slides/06-statement.png",
+    "slides/07-close.png"
+  ],
+  "captions": {
+    "linkedin": "For over 20 years, my job has been the same, even when the title wasn't. Banking. Pharma. Now AI.\n\nThe products, the customers and our approach all changed. One thing never did. The hardest part was never the technology. It was convincing a person that it actually works. That it's safe. That it brings real value, to them and to the people they answer to.\n\nMost new tools don't fail because they're bad. They fail because nobody made that case well enough.\n\nThe best moment in this work is always the same. You see it on their face when it clicks. They finally have a tool for the problem they've been fighting for years.\n\nThat moment is the treasure. Everything before it is the voyage.\n\nMore lessons: metaxis.io/blog\n\n#AI #Pharma #Banking",
+    "instagram": "For over 20 years, my job has been the same. Banking. Pharma. Now AI.\n\nThe hardest part was never the technology. It was convincing a person that it actually works.\n\nThat moment when it clicks is the treasure. Everything before it is the voyage.\n\nMore lessons: metaxis.io/blog\n\n#AI #Pharma #Banking",
+    "facebook": "For over 20 years, my job has been the same, even when the title wasn't. Banking. Pharma. Now AI.\n\nThe hardest part was never the technology. It was convincing a person that it actually works. That moment when it clicks is the treasure. Everything before it is the voyage.\n\nMore lessons: metaxis.io/blog"
+  },
+  "video_4x5": "video-4x5.mp4",
+  "video_4x5_cover": "video-4x5-cover.png"
+}

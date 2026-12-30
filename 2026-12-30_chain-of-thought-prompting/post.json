@@ -1,0 +1,27 @@
+{
+  "pack": "2026-12-30_chain-of-thought-prompting",
+  "brand": "metaxis",
+  "language": "en",
+  "linija": "A",
+  "title": "Chain-of-Thought Prompting",
+  "source_url": "https://metaxis.io/blog/chain-of-thought-prompting-step-by-step-reasoning",
+  "base_url": "https://gorancrljenica-dev.github.io/metaxis-social-assets/2026-12-30_chain-of-thought-prompting/",
+  "pdf": "carousel.pdf",
+  "thumbnail": "slides/01-cover.png",
+  "slides": [
+    "slides/01-cover.png",
+    "slides/02-statement.png",
+    "slides/03-pair.png",
+    "slides/04-statement.png",
+    "slides/05-statement.png",
+    "slides/06-pair.png",
+    "slides/07-close.png"
+  ],
+  "captions": {
+    "linkedin": "Ask the AI to think step by step before it answers. That is the core of Chain-of-Thought (CoT) prompting.\n\nWithout that instruction, the model aims for a fast, plausible reply. It skips assumptions and glosses over edge cases. You get a conclusion with no visible logic behind it.\n\nCoT makes the reasoning visible. The model connects the steps and can catch contradictions, and so can you. Without CoT, the AI acts like a commentator who announces a verdict. With CoT, it works like a detective who examines the evidence first.\n\nYou are not changing what the AI knows. You are changing how it uses what it knows.\n\nFor high-stakes decisions, pair CoT with the Cognitive Verifier Pattern (CVP). Skip CoT for simple factual lookups or one-step tasks.\n\nFull lesson: https://metaxis.io/blog/chain-of-thought-prompting-step-by-step-reasoning\n\n#AI #PromptEngineering #ChainOfThought",
+    "instagram": "Ask the AI to think step by step before it answers. That is Chain-of-Thought (CoT) prompting.\n\nWithout CoT, the AI acts like a commentator: it announces a verdict. With CoT, it works like a detective: it examines the evidence first, and only then reaches a conclusion.\n\nYou are not changing what the AI knows. You are changing how it uses what it knows.\n\nFull lesson: metaxis.io/blog/chain-of-thought-prompting-step-by-step-reasoning\n\n#AI #PromptEngineering #ChainOfThought",
+    "facebook": "Ask the AI to think step by step before it answers. That is Chain-of-Thought (CoT) prompting.\n\nWithout CoT, you get a conclusion with no visible logic behind it. With CoT, the reasoning is visible, and you can catch contradictions too.\n\nYou are not changing what the AI knows. You are changing how it uses what it knows.\n\nFull lesson: https://metaxis.io/blog/chain-of-thought-prompting-step-by-step-reasoning"
+  },
+  "video_4x5": "video-4x5.mp4",
+  "video_4x5_cover": "video-4x5-cover.png"
+}
